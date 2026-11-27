@@ -13,7 +13,7 @@ Vex is:
 
 - **Small and fast.** A hello world builds to about 50 KB and starts in under 2 ms, close to C. The binary is the whole program.
 - **Compiled ahead of time.** The compiler turns Vex into readable, portable C and builds it with the system C compiler. A garbage collector is built into every program, so there is nothing to free by hand.
-- **Safe and expressive.** Static types with inference, optionals instead of null, exhaustive pattern matching and errors you can see at every call. Familiar to anyone who knows Dart, Swift, Kotlin or Go.
+- **Safe and expressive.** Static types with inference, optionals instead of null, exhaustive pattern matching and errors you can see at every call.
 
 ```swift
 struct User {
@@ -38,7 +38,7 @@ Vex is at version 0.1 and in early development. The core language, the compiler 
 | Project | What it is | State |
 |---|---|---|
 | Vex | The language, the `vex` compiler and command line tool, and the standard library | In development |
-| Vex UI | A UI framework for native iOS and Android apps, written in Vex, as Flutter is to Dart | Planned |
+| Vex UI | A UI framework for native iOS and Android apps, written in Vex | Planned |
 
 ## License
 
