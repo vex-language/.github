@@ -27,6 +27,8 @@ fn main() {
 
 Vex is at version 0.1 and in early development. The language, the compiler and a first standard library work on macOS and Linux, on arm64 and x86-64. Expect breaking changes between versions; it isn't ready for production use.
 
+Vex is free and open source, under the MIT license or the Apache License 2.0, at your option. A runtime library exception covers the parts of Vex that the compiler builds into your programs, so you can ship them without including Vex's copyright and license notices.
+
 <br>
 
 <picture>
@@ -43,7 +45,3 @@ Vex UI is the framework for building iOS and Android apps in Vex, from one codeb
 - **Built on the language.** The compiler has no UI keywords. The framework is ordinary Vex code, using interfaces, generics and builder blocks.
 
 Vex UI is planned and in design. Work on it starts once the language features it is built on are complete.
-
-## License
-
-Vex is free and open source, under the MIT license or the Apache License 2.0, at your option. A runtime library exception covers the parts of Vex that the compiler builds into your programs, so you can ship them without including Vex's copyright and license notices.
