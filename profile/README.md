@@ -25,7 +25,7 @@ fn main() {
 }
 ```
 
-Vex is at version 0.1 and in early development. The language, the compiler and a first standard library work on macOS and Linux, on arm64 and x86-64. Expect breaking changes between versions; it isn't ready for production use.
+Vex is at version 0.3, a beta pre-release. The compiler, the standard library and the tools run on macOS, Linux and Windows, and build programs for those systems and for iOS and Android. Expect breaking changes before 1.0; it isn't ready for production use. Install it from [vexlang.org](https://vexlang.org).
 
 Vex is free and open source, under the MIT license or the Apache License 2.0, at your option. A runtime library exception covers the parts of Vex that the compiler builds into your programs, so you can ship them without including Vex's copyright and license notices.
 
@@ -44,4 +44,4 @@ Vex UI is the framework for building iOS and Android apps in Vex, from one codeb
 - **Views as code.** An interface is a tree of views written in plain Vex. When state changes, the tree is rebuilt, compared with the previous one, and only the widgets that changed are updated.
 - **Built on the language.** The compiler has no UI keywords. The framework is ordinary Vex code, using interfaces, generics and builder blocks.
 
-Vex UI is planned and in design. Work on it starts once the language features it is built on are complete.
+Vex UI is in early development, working toward its first preview. Apps run on iOS simulators and devices, Android support is in progress, and the set of views, layout and state is growing. Guides are at [ui.vexlang.org](https://ui.vexlang.org) and the plan is in [BACKLOG.md](https://github.com/vex-language/vex-ui/blob/main/BACKLOG.md).
